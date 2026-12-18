@@ -1,32 +1,36 @@
 import type { Metadata } from "next";
-import { Instagram, Mail, MapPin, Phone } from "lucide-react";
-import { ContactForm } from "@/components/ContactForm";
+import Link from "next/link";
+import { ArrowUpRight, Instagram, Mail, Phone } from "lucide-react";
 import { siteConfig } from "@/data/site-config";
 
-export const metadata: Metadata = { title: "Contact", description: "Contact Apex Derm with a question." };
+export const metadata: Metadata = { title: "Contact", description: "Contact Apex Derm with a company or product question." };
 
 export default function ContactPage() {
   return (
     <div className="page-shell contact-page">
       <section className="page-intro">
-        <span className="eyebrow">We’re listening</span>
-        <h1>Let’s <em>talk.</em></h1>
-        <p>Have a question about the store or a product? We’d love to hear from you. Contact methods will be updated when confirmed.</p>
+        <span className="eyebrow">Apex Derm / Contact</span>
+        <h1>Get in <em>touch.</em></h1>
+        <p>Have a question about Apex Derm or its product areas? Reach out through our social channel or use the contact details listed here.</p>
       </section>
       <div className="contact-layout">
         <div className="contact-details">
-          <span className="eyebrow">Contact details</span>
-          <h2>Here when<br /><em>you need us.</em></h2>
-          <p>Business contact information is being configured. Please check back soon.</p>
+          <span className="eyebrow">Say hello</span>
+          <h2>We’re here to <em>connect.</em></h2>
+          <p>For company and product questions, contact Apex Derm on Instagram. We’ll add more contact options here when they are available.</p>
           <div className="contact-detail-list">
-            <div><Mail size={17} /><span>{siteConfig.contactEmail || "Email address to be added"}</span></div>
-            <div><Phone size={17} /><span>{siteConfig.contactPhone || "Phone number to be added"}</span></div>
-            <div><MapPin size={17} /><span>{siteConfig.address || "Business location to be added"}</span></div>
             <div><Instagram size={17} /><a href={siteConfig.instagramUrl} target="_blank" rel="noreferrer">{siteConfig.instagramHandle}</a></div>
+            {siteConfig.contactEmail && <div><Mail size={17} /><a href={`mailto:${siteConfig.contactEmail}`}>{siteConfig.contactEmail}</a></div>}
+            {siteConfig.contactPhone && <div><Phone size={17} /><a href={`tel:${siteConfig.contactPhone}`}>{siteConfig.contactPhone}</a></div>}
           </div>
-          <p className="business-hours">{siteConfig.businessHours || "Business hours to be confirmed."}</p>
         </div>
-        <div className="contact-form-wrap"><span className="eyebrow">Send a note</span><ContactForm /></div>
+        <aside className="contact-note">
+          <span className="eyebrow">Apex Derm on Instagram</span>
+          <h2>Follow along, or <em>send us a message.</em></h2>
+          <p>Instagram is the current public contact channel listed for Apex Derm.</p>
+          <a className="button button-primary" href={siteConfig.instagramUrl} target="_blank" rel="noreferrer">Visit {siteConfig.instagramHandle} <ArrowUpRight size={16} /></a>
+          <Link className="contact-back-link" href="/products/">Explore product areas</Link>
+        </aside>
       </div>
     </div>
   );

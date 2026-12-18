@@ -1,6 +1,6 @@
 export const categories = [
-  { name: "Cleansers", detail: "Sample category", tone: "mist", mark: "01" },
-  { name: "Moisturizers", detail: "Sample category", tone: "peach", mark: "02" },
-  { name: "Sunscreens", detail: "Sample category", tone: "sun", mark: "03" },
-  { name: "Serums", detail: "Sample category", tone: "lilac", mark: "04" },
+  { name: "Cleansers", detail: "Cleansing", description: "The first step in many skincare routines.", tone: "mist", mark: "01" },
+  { name: "Moisturizers", detail: "Moisture", description: "Everyday hydration and moisturising care.", tone: "peach", mark: "02" },
+  { name: "Sunscreens", detail: "Sun care", description: "Products made for sun protection routines.", tone: "sun", mark: "03" },
+  { name: "Serums", detail: "Targeted care", description: "Lightweight formulas for different routines.", tone: "lilac", mark: "04" },
 ];

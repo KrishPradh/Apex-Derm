@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Inter, Manrope } from "next/font/google";
-import { CartProvider } from "@/context/CartContext";
 import { Footer, Header } from "@/components/Storefront";
 import { siteConfig } from "@/data/site-config";
 import "./globals.css";
@@ -15,6 +14,10 @@ export const metadata: Metadata = {
     template: "%s | Apex Derm",
   },
   description: siteConfig.description,
+  icons: {
+    icon: "/images/brand/Logo.png",
+    apple: "/images/brand/Logo.png",
+  },
   openGraph: {
     title: "Apex Derm | Thoughtful Skincare",
     description: siteConfig.description,
@@ -36,11 +39,9 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
   return (
     <html lang="en">
       <body className={`${bodyFont.variable} ${displayFont.variable}`}>
-        <CartProvider>
-          <Header />
-          <main>{children}</main>
-          <Footer />
-        </CartProvider>
+        <Header />
+        <main>{children}</main>
+        <Footer />
       </body>
     </html>
   );

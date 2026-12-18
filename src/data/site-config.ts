@@ -1,16 +1,11 @@
 export const siteConfig = {
   name: "Apex Derm",
-  description: "A thoughtful place to explore skincare and dermatology-focused products.",
-  announcement: "A considered approach to everyday skincare.",
+  description: "Apex Derm brings together skincare and dermatology-focused products with clear, helpful information.",
+  announcement: "Skincare and dermatology-focused products, thoughtfully presented.",
   instagramUrl: "https://www.instagram.com/apexderm455/?hl=en",
   instagramHandle: "@apexderm455",
   canonicalUrl: "",
   contactEmail: "",
   contactPhone: "",
-  whatsappNumber: "",
   address: "",
-  businessHours: "",
-  shippingCharge: null as number | null,
-  newsletterEndpoint: "",
-  contactFormEndpoint: "",
 };

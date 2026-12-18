@@ -72,7 +72,7 @@ export function Footer() {
         <div className="footer-brand">
           <Link className="wordmark footer-wordmark" href="/">
             <Image className="brand-logo" src="/images/brand/Logo.png" alt="" width={48} height={48} />
-            <span>apex<span className="wordmark-light">derm</span></span>
+            <span className="wordmark-light">Apex Derm</span>
           </Link>
           <p>Skincare and dermatology-focused products, presented with clarity and care.</p>
           <a className="social-link" href={siteConfig.instagramUrl} target="_blank" rel="noreferrer">

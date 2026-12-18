@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArrowDown, ArrowRight, ArrowUpRight, Sparkles } from "lucide-react";
+import Image from "next/image";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { ProductCard } from "@/components/ProductCard";
 import { productShowcase } from "@/data/product-showcase";
 
@@ -17,19 +18,26 @@ export default function HomePage() {
           </div>
           <div className="hero-footnote"><span>APEX DERM</span><span>Cosmetic and aesthetic products</span></div>
         </div>
-        <div className="hero-visual">
-          <div className="hero-photo">
-            <div className="hero-sun" />
-            <div className="hero-shape shape-back" />
-            <div className="hero-shape shape-front" />
-            <div className="hero-leaf leaf-one" />
-            <div className="hero-leaf leaf-two" />
-            <span className="hero-image-note">Care, with<br />clarity.</span>
+        <div className="hero-visual" aria-hidden="true">
+          <Image
+            className="hero-background-image"
+            src="/images/lifestyle/apex-hero-still-life.png"
+            alt=""
+            fill
+            sizes="100vw"
+            preload
+          />
+          <div className="hero-bottle-label hero-bottle-label-moisturizer">
+            <span className="hero-bottle-brand">APEX</span>
+            <span className="hero-bottle-subbrand">DERM</span>
+            <span className="hero-bottle-product">MOISTURIZER</span>
           </div>
-          <span className="hero-side-caption">A LITTLE ABOUT APEX DERM</span>
-          <span className="hero-seal"><Sparkles size={16} /><span>COSMETIC<br />AESTHETIC<br />FOCUS</span></span>
+          <div className="hero-bottle-label hero-bottle-label-sunscreen">
+            <span className="hero-bottle-brand">APEX</span>
+            <span className="hero-bottle-subbrand">DERM</span>
+            <span className="hero-bottle-product">SUNSCREEN</span>
+          </div>
         </div>
-        <Link href="#product-areas" className="scroll-cue" aria-label="Scroll to explore"><ArrowDown size={16} /> Scroll to explore</Link>
       </section>
 
       <section className="intro-strip">

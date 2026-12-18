@@ -36,7 +36,7 @@ export function Header() {
           </button>
           <Link className="wordmark" href="/" aria-label="Apex Derm home">
             <Image className="brand-logo" src="/images/brand/Logo.png" alt="" width={48} height={48} priority />
-            <span>apex<span className="wordmark-light">derm</span></span>
+            <span className="wordmark-light">Apex Derm</span>
           </Link>
           <nav className="desktop-nav" aria-label="Main navigation">
             {links.map((link) => (

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { ProductCard } from "@/components/ProductCard";
-import { categories } from "@/data/categories";
+import { productShowcase } from "@/data/product-showcase";
 
 export const metadata: Metadata = {
   title: "Products",
@@ -14,17 +14,17 @@ export default function ProductsPage() {
     <div className="page-shell products-page">
       <section className="page-intro">
         <span className="eyebrow">Apex Derm / Products</span>
-        <h1>Our skincare <em>focus.</em></h1>
-        <p>Get to know the product areas connected to Apex Derm. This is a general overview, not a product catalog—specific product names, ingredients, and directions should always be confirmed from the product packaging.</p>
-        <span className="intro-mark">PRODUCT AREAS / 01</span>
+        <h1>Our featured <em>products.</em></h1>
+        <p>Explore products from the Apex Derm range. For complete ingredients, directions, and product details, refer to the packaging.</p>
+        <span className="intro-mark">PRODUCTS / 01</span>
       </section>
       <section className="product-overview section">
-        <div className="section-heading">
-          <div><span className="eyebrow">Product areas</span><h2>Skincare, in <em>four parts.</em></h2></div>
-          <p className="section-side-copy">Learn about the broad categories we focus on. Product availability and item details are not listed on this informational website.</p>
+        <div className="section-heading product-section-heading">
+          <div><span className="eyebrow">The Apex Derm range</span><h2>Product <em>spotlight.</em></h2></div>
+          <p className="product-section-note">A visual introduction to selected products. This website is informational and does not process orders.</p>
         </div>
         <div className="product-grid">
-          {categories.map((category) => <ProductCard key={category.name} category={category} />)}
+          {productShowcase.map((product, index) => <ProductCard key={product.name} product={product} index={index} />)}
         </div>
       </section>
       <section className="product-note">

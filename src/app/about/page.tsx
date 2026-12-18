@@ -13,7 +13,7 @@ export default function AboutPage() {
       <section className="page-intro about-intro">
         <span className="eyebrow">Apex Derm / About</span>
         <h1>Skincare with<br /><em>clarity and care.</em></h1>
-        <p>Apex Derm is focused on skincare and dermatology-related products. We created this simple overview to introduce our company, explain our product areas, and make it easy to get in touch.</p>
+        <p>Apex Derm is a cosmetic and aesthetic company. This page introduces our company, explains our product areas and makes it easy to get in touch.</p>
         <span className="intro-mark">ABOUT APEX DERM</span>
       </section>
       <section className="about-feature">

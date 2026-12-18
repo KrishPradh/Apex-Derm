@@ -24,14 +24,14 @@ npm run lint
 npm run build
 ```
 
-The production build uses `output: "export"` and writes the static site to `out/`. Deploy that directory to a static host. Product-category illustrations are CSS-based and do not depend on a remote image service.
+The production build uses `output: "export"` and writes the static site to `out/`. Deploy that directory to a static host. Product photos are stored locally in `public/images/products/`.
 
 ## Content and configuration
 
-- Edit the product-area overview in `src/data/categories.ts`.
+- Edit the product showcase names, descriptions, and image paths in `src/data/product-showcase.ts`.
 - Update the site description and public contact links in `src/data/site-config.ts`.
 - The site uses `public/images/brand/Logo.png` in its header, footer, and browser icon.
-- Add approved product imagery to `public/images/` when available.
+- Replace product photos in `public/images/products/` when approved updated imagery is available.
 - Keep product-specific claims, ingredients, usage instructions, and other factual details aligned with verified packaging or manufacturer information.
 
 The current public contact channel is Apex Derm's Instagram account. Add further contact details to the site configuration when they are confirmed.
